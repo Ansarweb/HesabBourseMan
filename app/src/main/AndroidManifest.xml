@@ -29,7 +29,11 @@
             </intent-filter>
 
         </activity>
-
+        <!-- صفحه ژورنال معاملات -->
+        <activity
+            android:name=".JournalActivity"
+            android:screenOrientation="portrait"
+            android:exported="false" />
         <!-- صفحه اصلی برنامه -->
         <activity
             android:name=".MainActivity"
