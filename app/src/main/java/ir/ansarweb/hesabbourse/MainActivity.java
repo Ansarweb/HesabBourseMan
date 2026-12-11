@@ -161,7 +161,12 @@ public class MainActivity extends Activity {
     moneyHistory.setText("💳 تاریخچه واریز و برداشت");
     moneyHistory.setOnClickListener(v -> showMoneyHistoryDialog());
     content.addView(moneyHistory);
-
+    Button journal = new Button(this);
+    journal.setText("📓 ژورنال معاملات");
+    journal.setOnClickListener(v ->
+            startActivity(new Intent(this, JournalActivity.class)));
+    content.addView(journal);
+        
     Button realized = new Button(this);
     realized.setText("💰 سود/زیان تحقق‌یافته");
     realized.setOnClickListener(v -> showRealizedProfitDialog());
